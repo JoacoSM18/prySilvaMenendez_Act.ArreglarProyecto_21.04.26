@@ -74,7 +74,7 @@ namespace pryFernandezIES
             comandoBD.CommandText = "LOGS";
             
             objDataAdap = new OleDbDataAdapter(comandoBD);           
-            objDataAdap.Fill(objDataSet, "LOGS");
+            objDataAdap.Fill(objDataSet, "LOGS"); 
             
             DataTable dt = objDataSet.Tables["LOGS"];         
             DataRow dr = dt.NewRow();
