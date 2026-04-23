@@ -44,15 +44,16 @@ namespace pryFernandezIES
 
         private void frmInicio_KeyDown(object sender, KeyEventArgs e)
         {
-            if (e.KeyCode == Keys.Escape)
-            {
-                e.Handled = true;
-                Application.Exit();
-            }
+            
         }
 
 
         private void frmInicio_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void pctInicio_Click(object sender, EventArgs e)
         {
 
         }

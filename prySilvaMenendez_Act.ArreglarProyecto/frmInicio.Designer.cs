@@ -29,7 +29,6 @@ namespace pryFernandezIES
         /// </summary>
         private void InitializeComponent()
         {
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmInicio));
             this.btnIniciar = new System.Windows.Forms.Button();
             this.btnCerrar = new System.Windows.Forms.Button();
             this.btnMinimizar = new System.Windows.Forms.Button();
@@ -90,6 +89,7 @@ namespace pryFernandezIES
             this.pctInicio.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.pctInicio.TabIndex = 3;
             this.pctInicio.TabStop = false;
+            this.pctInicio.Click += new System.EventHandler(this.pctInicio_Click);
             // 
             // frmInicio
             // 
@@ -103,7 +103,6 @@ namespace pryFernandezIES
             this.Controls.Add(this.btnIniciar);
             this.Controls.Add(this.pctInicio);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
-            this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.KeyPreview = true;
             this.Name = "frmInicio";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
